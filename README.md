@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Argil (Argil AI) is an AI avatar video generation platform for the creator economy. Its API programmatically produces talking-avatar videos from text or audio, clones custom avatars and voices, manages B-roll assets, and delivers render events via webhooks - turning a script into a finished, subtitled avatar video.
+Argil (Argil AI) is an AI‑powered avatar video generation platform that enables creators to transform scripts into fully rendered, subtitled avatar videos. The API programmatically creates talking‑avatar videos from text or audio, clones custom avatars and voices, manages B‑roll assets, and streams render‑event webhooks, providing a seamless end‑to‑end media production workflow for content creators and brands.
 
 **Areas:** Artificial Intelligence · Video Generation · Avatars · Voice Cloning · Content Automation
 
@@ -72,23 +72,64 @@ Argil (Argil AI) is an AI avatar video generation platform for the creator econo
 
 Everything profiled for Argil is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/argil/](https://apis.io/providers/argil/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (14)
 
 - [Argil Assets API](https://apis.io/apis/argil/argil-assets-api/) — Upload and manage B-roll and media assets.
 - [Argil Avatars API](https://apis.io/apis/argil/argil-avatars-api/) — Create and list avatars and digital twins.
 - [Argil Videos API](https://apis.io/apis/argil/argil-videos-api/) — Create, render, and manage avatar videos.
 - [Argil Voices API](https://apis.io/apis/argil/argil-voices-api/) — Clone, list, and sync voices.
 - [Argil Webhooks API](https://apis.io/apis/argil/argil-webhooks-api/) — Register and manage render-event webhooks.
+- [Argil Account API](https://apis.io/apis/argil/argil-account-api/) — Credits, and the plans you can buy.
+- [Argil Apps API](https://apis.io/apis/argil/argil-apps-api/) — Ready-made workflows of the agent, started as sessions.
+- [Argil Conversations API](https://apis.io/apis/argil/argil-conversations-api/) — The conversations with the agent: where each stands, its messages, its results.
+- [Argil Elements API](https://apis.io/apis/argil/argil-elements-api/) — Characters, styles, locations, props and lore.
+- [Argil Generations API](https://apis.io/apis/argil/argil-generations-api/) — One model run producing videos, images or audio.
+- [Argil Models API](https://apis.io/apis/argil/argil-models-api/) — What you can generate, with which inputs, at which price.
+- [Argil Responses API](https://apis.io/apis/argil/argil-responses-api/) — Talk to Argil’s agent, which plans and makes videos, in the OpenAI Responses format: start a conversation, reply, answer its questions. Chat Completions…
+- [Argil Webhook endpoints API](https://apis.io/apis/argil/argil-webhook-endpoints-api/) — Where your workspace’s events are pushed.
+- [Argil Webhook events API](https://apis.io/apis/argil/argil-webhook-events-api/) — Events pushed to your endpoints.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Argil Webhooks](https://apis.io/asyncapis/argil/argil-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Argil Agentic Access](https://apis.io/agentic-access/argil/argil-agentic-access/)
+
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [App](https://apis.io/schemas/argil/argil-app/)
+- [Asset](https://apis.io/schemas/argil/argil-asset/)
+- [Avatar](https://apis.io/schemas/argil/argil-avatar/)
+- [ChatCompletionCreateParams](https://apis.io/schemas/argil/argil-chat-completion-create-params/)
+- [Conversation](https://apis.io/schemas/argil/argil-conversation/)
+- [CreateAvatarRequest](https://apis.io/schemas/argil/argil-create-avatar-request/)
+- [CreateVideoRequest](https://apis.io/schemas/argil/argil-create-video-request/)
+- [CreateVoiceRequest](https://apis.io/schemas/argil/argil-create-voice-request/)
+- [CreateWebhookRequest](https://apis.io/schemas/argil/argil-create-webhook-request/)
+- [Generation](https://apis.io/schemas/argil/argil-generation/)
+- [Response](https://apis.io/schemas/argil/argil-response/)
+- [ResponseCreateParams](https://apis.io/schemas/argil/argil-response-create-params/)
+- [Video](https://apis.io/schemas/argil/argil-video/)
+- [Voice](https://apis.io/schemas/argil/argil-voice/)
+- [Webhook](https://apis.io/schemas/argil/argil-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Argil Context](https://apis.io/jsonld/argil/argil-context/)
 
 #### Collections (6)
 
@@ -100,6 +141,12 @@ Postman and Open Collection request collections.
 - [Argil Assets Videos API](https://apis.io/collections/argil/open-argil-videos-api/)
 - [Argil Assets Voices API](https://apis.io/collections/argil/open-argil-voices-api/)
 - [Argil Assets Webhooks API](https://apis.io/collections/argil/open-argil-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Argil API Rules](https://apis.io/rules/argil/argil-rules/)
 
 #### Security (2)
 
@@ -132,11 +179,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.argil.ai/)
 - [Documentation](https://docs.argil.ai)
+- [Getting started](https://docs.argil.ai/pages/get-started/quickstart)
+- [API reference](https://docs.argil.ai/llms.txt)
+- [Pricing](https://www.argil.ai/pricing)
 - [Blog](https://www.argil.ai/blog)
+- [Terms of service](https://www.argil.ai/terms)
+- [Privacy policy](https://www.argil.ai/privacy)
+- [GitHub](https://github.com/argildotai)
 
 ## API Evangelist rating
 
-**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.9** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -147,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 32.1 |
 | Access clarity | 7.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,6 +223,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 10.5** — AI & Biometrics
 
