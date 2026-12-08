@@ -105,25 +105,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Argil Agentic Access](https://apis.io/agentic-access/argil/argil-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (30)
 
 The data models the API reads and writes.
 
 - [App](https://apis.io/schemas/argil/argil-app/)
 - [Asset](https://apis.io/schemas/argil/argil-asset/)
 - [Avatar](https://apis.io/schemas/argil/argil-avatar/)
+- [Balance](https://apis.io/schemas/argil/argil-balance/)
 - [ChatCompletionCreateParams](https://apis.io/schemas/argil/argil-chat-completion-create-params/)
+- [Checkout](https://apis.io/schemas/argil/argil-checkout/)
+- [CheckoutCreateParams](https://apis.io/schemas/argil/argil-checkout-create-params/)
 - [Conversation](https://apis.io/schemas/argil/argil-conversation/)
 - [CreateAvatarRequest](https://apis.io/schemas/argil/argil-create-avatar-request/)
 - [CreateVideoRequest](https://apis.io/schemas/argil/argil-create-video-request/)
 - [CreateVoiceRequest](https://apis.io/schemas/argil/argil-create-voice-request/)
 - [CreateWebhookRequest](https://apis.io/schemas/argil/argil-create-webhook-request/)
+- [DeletedObject](https://apis.io/schemas/argil/argil-deleted-object/)
+- [Element](https://apis.io/schemas/argil/argil-element/)
+- [ElementList](https://apis.io/schemas/argil/argil-element-list/)
 - [Generation](https://apis.io/schemas/argil/argil-generation/)
+- [Model](https://apis.io/schemas/argil/argil-model/)
+- [ModelList](https://apis.io/schemas/argil/argil-model-list/)
+- [ModelMode](https://apis.io/schemas/argil/argil-model-mode/)
+- [PlanList](https://apis.io/schemas/argil/argil-plan-list/)
 - [Response](https://apis.io/schemas/argil/argil-response/)
 - [ResponseCreateParams](https://apis.io/schemas/argil/argil-response-create-params/)
 - [Video](https://apis.io/schemas/argil/argil-video/)
 - [Voice](https://apis.io/schemas/argil/argil-voice/)
 - [Webhook](https://apis.io/schemas/argil/argil-webhook/)
+- …and 5 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -189,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 28.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 52.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 56.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 24.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -210,7 +221,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -225,8 +236,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.5** — AI & Biometrics
+**Regulatory alignment 5.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/argil/](https://apis.io/providers/argil/).
 
